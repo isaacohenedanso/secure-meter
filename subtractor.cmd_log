@@ -1,0 +1,1 @@
+xst -intstyle ise -ifn "/home/isaacd/Documents/Projects/Xilinx/secure_meter/subtractor.xst" -ofn "/home/isaacd/Documents/Projects/Xilinx/secure_meter/subtractor.syr" 

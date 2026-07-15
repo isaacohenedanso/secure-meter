@@ -1,0 +1,6 @@
+xst -intstyle ise -ifn "/home/isaacd/Documents/Projects/Xilinx/secure_meter/tribuffer.xst" -ofn "/home/isaacd/Documents/Projects/Xilinx/secure_meter/tribuffer.syr" 
+xst -intstyle ise -ifn "/home/isaacd/Documents/Projects/Xilinx/secure_meter/tribuffer.xst" -ofn "/home/isaacd/Documents/Projects/Xilinx/secure_meter/tribuffer.syr" 
+xst -intstyle ise -ifn "/home/isaacd/Documents/Projects/Xilinx/secure_meter/tribuffer.xst" -ofn "/home/isaacd/Documents/Projects/Xilinx/secure_meter/tribuffer.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc7a100t-csg324-1 tribuffer.ngc tribuffer.ngd  
+map -intstyle ise -p xc7a100t-csg324-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -mt off -ir off -pr off -lc off -power off -o tribuffer_map.ncd tribuffer.ngd tribuffer.pcf 
+xst -intstyle ise -ifn "/home/isaacd/Documents/Projects/Xilinx/secure_meter/tribuffer.xst" -ofn "/home/isaacd/Documents/Projects/Xilinx/secure_meter/tribuffer.syr" 

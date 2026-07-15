@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "unisims_ver" -lib "unimacro_ver" -lib "xilinxcorelib_ver" -lib "secureip" -o "/home/isaacd/Documents/Projects/Xilinx/secure_meter/register_isim_beh.exe" -prj "/home/isaacd/Documents/Projects/Xilinx/secure_meter/register_beh.prj" "work.register" "work.glbl" 

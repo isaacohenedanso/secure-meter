@@ -1,0 +1,678 @@
+Release 14.7 Map P.20131013 (lin64)
+Xilinx Map Application Log File for Design 'DP'
+
+Design Information
+------------------
+Command Line   : map -intstyle ise -p xc7a100t-csg324-1 -w -logic_opt off -ol
+high -t 1 -xt 0 -register_duplication off -r 4 -mt off -ir off -pr off -lc off
+-power off -o DP_map.ncd DP.ngd DP.pcf 
+Target Device  : xc7a100t
+Target Package : csg324
+Target Speed   : -1
+Mapper Version : artix7 -- $Revision: 1.55 $
+Mapped Date    : Wed Jul 15 13:59:27 2026
+
+WARNING:LIT:701 - PAD symbol "outputtext<159>" has an undefined IOSTANDARD.
+WARNING:LIT:702 - PAD symbol "outputtext<159>" is not constrained (LOC) to a
+   specific location.
+Mapping design into LUTs...
+Running directed packing...
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_0_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_1_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_2_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_3_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_4_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_5_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_6_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_7_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_8_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_9_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_100_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_101_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_102_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_110_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_103_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_111_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_104_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_112_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_120_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_105_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_113_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_121_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_106_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_114_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_122_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_130_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_107_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_115_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_123_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_131_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_108_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_116_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_124_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_132_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_140_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_109_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_117_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_125_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_133_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_141_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_118_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_126_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_134_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_142_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_150_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_119_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_127_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_135_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_143_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_151_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_10_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_128_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_136_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_144_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_152_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_11_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_129_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_137_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_145_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_153_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_12_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_20_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_138_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_146_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_154_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_13_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_21_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_139_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_147_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_155_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_14_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_22_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_30_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_148_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_156_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_15_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_23_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_31_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_149_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_157_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_16_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_24_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_32_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_40_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_158_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_17_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_25_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_33_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_41_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_159_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_18_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_26_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_34_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_42_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_50_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_19_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_27_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_35_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_43_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_51_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_28_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_36_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_44_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_52_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_60_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_29_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_37_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_45_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_53_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_61_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_38_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_46_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_54_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_62_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_70_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_39_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_47_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_55_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_63_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_71_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_48_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_56_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_64_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_72_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_80_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_49_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_57_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_65_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_73_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_81_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_58_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_66_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_74_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_82_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_90_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_59_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_67_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_75_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_83_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_91_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_68_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_76_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_84_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_92_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_69_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_77_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_85_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_93_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_78_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_86_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_94_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_79_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_87_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_95_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_88_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_96_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_89_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_97_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_98_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+WARNING:Pack:2912 - The LUT-1 inverter "buffer/en_inv1_INV_0" failed to join the
+   "OLOGICE2" comp matched to output buffer "outputtext_99_OBUFT".  This may
+   result in suboptimal timing.  The LUT-1 inverter buffer/en_inv1_INV_0 drives
+   multiple loads.
+Running delay-based LUT packing...
+Updating timing models...
+INFO:Map:215 - The Interim Design Summary has been generated in the MAP Report
+   (.mrp).
+Running timing-driven placement...
+Total REAL time at the beginning of Placer: 27 secs 
+Total CPU  time at the beginning of Placer: 26 secs 
+
+Phase 1.1  Initial Placement Analysis
+Phase 1.1  Initial Placement Analysis (Checksum:3398) REAL time: 29 secs 
+
+Phase 2.7  Design Feasibility Check
+Phase 2.7  Design Feasibility Check (Checksum:3398) REAL time: 30 secs 
+
+Phase 3.31  Local Placement Optimization
+Phase 3.31  Local Placement Optimization (Checksum:3398) REAL time: 30 secs 
+
+Phase 4.2  Initial Placement for Architecture Specific Features
+.     

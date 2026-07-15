@@ -1,0 +1,4 @@
+verilog work "subtractor.v"
+verilog work "register.v"
+verilog work "mux.v"
+verilog work "down_counter.v"

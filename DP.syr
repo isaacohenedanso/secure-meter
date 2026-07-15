@@ -1,0 +1,1231 @@
+Release 14.7 - xst P.20131013 (lin64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+--> 
+Parameter TMPDIR set to xst/projnav.tmp
+
+
+Total REAL time to Xst completion: 0.00 secs
+Total CPU time to Xst completion: 0.05 secs
+ 
+--> 
+Parameter xsthdpdir set to xst
+
+
+Total REAL time to Xst completion: 0.00 secs
+Total CPU time to Xst completion: 0.05 secs
+ 
+--> 
+Reading design: DP.prj
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Parsing
+  3) HDL Elaboration
+  4) HDL Synthesis
+       4.1) HDL Synthesis Report
+  5) Advanced HDL Synthesis
+       5.1) Advanced HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Partition Report
+  8) Design Summary
+       8.1) Primitive and Black Box Usage
+       8.2) Device utilization summary
+       8.3) Partition Resource Summary
+       8.4) Timing Report
+            8.4.1) Clock Information
+            8.4.2) Asynchronous Control Signals Information
+            8.4.3) Timing Summary
+            8.4.4) Timing Details
+            8.4.5) Cross Clock Domains Report
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input File Name                    : "DP.prj"
+Ignore Synthesis Constraint File   : NO
+
+---- Target Parameters
+Output File Name                   : "DP"
+Output Format                      : NGC
+Target Device                      : xc7a100t-1-csg324
+
+---- Source Options
+Top Module Name                    : DP
+Automatic FSM Extraction           : YES
+FSM Encoding Algorithm             : Auto
+Safe Implementation                : No
+FSM Style                          : LUT
+RAM Extraction                     : Yes
+RAM Style                          : Auto
+ROM Extraction                     : Yes
+Shift Register Extraction          : YES
+ROM Style                          : Auto
+Resource Sharing                   : YES
+Asynchronous To Synchronous        : NO
+Shift Register Minimum Size        : 2
+Use DSP Block                      : Auto
+Automatic Register Balancing       : No
+
+---- Target Options
+LUT Combining                      : Auto
+Reduce Control Sets                : Auto
+Add IO Buffers                     : YES
+Global Maximum Fanout              : 100000
+Add Generic Clock Buffer(BUFG)     : 32
+Register Duplication               : YES
+Optimize Instantiated Primitives   : NO
+Use Clock Enable                   : Auto
+Use Synchronous Set                : Auto
+Use Synchronous Reset              : Auto
+Pack IO Registers into IOBs        : Auto
+Equivalent register Removal        : YES
+
+---- General Options
+Optimization Goal                  : Speed
+Optimization Effort                : 1
+Power Reduction                    : NO
+Keep Hierarchy                     : No
+Netlist Hierarchy                  : As_Optimized
+RTL Output                         : Yes
+Global Optimization                : AllClockNets
+Read Cores                         : YES
+Write Timing Constraints           : NO
+Cross Clock Analysis               : NO
+Hierarchy Separator                : /
+Bus Delimiter                      : <>
+Case Specifier                     : Maintain
+Slice Utilization Ratio            : 100
+BRAM Utilization Ratio             : 100
+DSP48 Utilization Ratio            : 100
+Auto BRAM Packing                  : NO
+Slice Utilization Ratio Delta      : 5
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Parsing                                  *
+=========================================================================
+Analyzing Verilog file "/home/isaacd/Documents/Projects/Xilinx/secure_meter/subtractor.v" into library work
+Parsing module <subtractor>.
+Analyzing Verilog file "/home/isaacd/Documents/Projects/Xilinx/secure_meter/register.v" into library work
+Parsing module <register>.
+Analyzing Verilog file "/home/isaacd/Documents/Projects/Xilinx/secure_meter/mux.v" into library work
+Parsing module <mux>.
+Analyzing Verilog file "/home/isaacd/Documents/Projects/Xilinx/secure_meter/tribuffer.v" into library work
+Parsing module <tribuffer>.
+Analyzing Verilog file "/home/isaacd/Documents/Projects/Xilinx/secure_meter/text_register.v" into library work
+Parsing module <text_register>.
+Analyzing Verilog file "/home/isaacd/Documents/Projects/Xilinx/secure_meter/shift_register.v" into library work
+Parsing module <shift_register>.
+Analyzing Verilog file "/home/isaacd/Documents/Projects/Xilinx/secure_meter/multiplier.v" into library work
+Parsing module <multiplier>.
+Analyzing Verilog file "/home/isaacd/Documents/Projects/Xilinx/secure_meter/mod.v" into library work
+Parsing module <mod>.
+Analyzing Verilog file "/home/isaacd/Documents/Projects/Xilinx/secure_meter/down_counter.v" into library work
+Parsing module <down_counter>.
+Analyzing Verilog file "/home/isaacd/Documents/Projects/Xilinx/secure_meter/DP.v" into library work
+Parsing module <DP>.
+
+=========================================================================
+*                            HDL Elaboration                            *
+=========================================================================
+
+Elaborating module <DP>.
+
+Elaborating module <down_counter>.
+
+Elaborating module <mux(N=8)>.
+
+Elaborating module <register(N=8)>.
+
+Elaborating module <subtractor(N=8)>.
+
+Elaborating module <shift_register>.
+
+Elaborating module <multiplier>.
+
+Elaborating module <mux(N=32)>.
+
+Elaborating module <register(N=32)>.
+
+Elaborating module <register>.
+
+Elaborating module <mod>.
+
+Elaborating module <text_register>.
+
+Elaborating module <tribuffer(N=160)>.
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <DP>.
+    Related source file is "/home/isaacd/Documents/Projects/Xilinx/secure_meter/DP.v".
+    Summary:
+	no macro.
+Unit <DP> synthesized.
+
+Synthesizing Unit <down_counter>.
+    Related source file is "/home/isaacd/Documents/Projects/Xilinx/secure_meter/down_counter.v".
+        N = 8
+    Found 8-bit comparator greater for signal <egt0> created at line 11
+    Summary:
+	inferred   1 Comparator(s).
+Unit <down_counter> synthesized.
+
+Synthesizing Unit <mux_1>.
+    Related source file is "/home/isaacd/Documents/Projects/Xilinx/secure_meter/mux.v".
+        N = 8
+    Summary:
+	inferred   1 Multiplexer(s).
+Unit <mux_1> synthesized.
+
+Synthesizing Unit <register_1>.
+    Related source file is "/home/isaacd/Documents/Projects/Xilinx/secure_meter/register.v".
+        N = 8
+    Found 8-bit register for signal <Q>.
+    Summary:
+	inferred   8 D-type flip-flop(s).
+Unit <register_1> synthesized.
+
+Synthesizing Unit <subtractor>.
+    Related source file is "/home/isaacd/Documents/Projects/Xilinx/secure_meter/subtractor.v".
+        N = 8
+    Found 8-bit adder for signal <outp> created at line 6.
+    Summary:
+	inferred   1 Adder/Subtractor(s).
+Unit <subtractor> synthesized.
+
+Synthesizing Unit <shift_register>.
+    Related source file is "/home/isaacd/Documents/Projects/Xilinx/secure_meter/shift_register.v".
+    Found 160-bit register for signal <DD>.
+    Found 16-bit register for signal <Q>.
+    Summary:
+	inferred 176 D-type flip-flop(s).
+Unit <shift_register> synthesized.
+
+Synthesizing Unit <multiplier>.
+    Related source file is "/home/isaacd/Documents/Projects/Xilinx/secure_meter/multiplier.v".
+        N = 16
+    Found 16x32-bit multiplier for signal <n0003> created at line 7.
+    Summary:
+	inferred   1 Multiplier(s).
+Unit <multiplier> synthesized.
+
+Synthesizing Unit <mux_2>.
+    Related source file is "/home/isaacd/Documents/Projects/Xilinx/secure_meter/mux.v".
+        N = 32
+    Summary:
+	inferred   1 Multiplexer(s).
+Unit <mux_2> synthesized.
+
+Synthesizing Unit <register_2>.
+    Related source file is "/home/isaacd/Documents/Projects/Xilinx/secure_meter/register.v".
+        N = 32
+    Found 32-bit register for signal <Q>.
+    Summary:
+	inferred  32 D-type flip-flop(s).
+Unit <register_2> synthesized.
+
+Synthesizing Unit <register>.
+    Related source file is "/home/isaacd/Documents/Projects/Xilinx/secure_meter/register.v".
+        N = 16
+    Found 16-bit register for signal <Q>.
+    Summary:
+	inferred  16 D-type flip-flop(s).
+Unit <register> synthesized.
+
+Synthesizing Unit <mod>.
+    Related source file is "/home/isaacd/Documents/Projects/Xilinx/secure_meter/mod.v".
+        N = 16
+    Summary:
+	no macro.
+Unit <mod> synthesized.
+
+Synthesizing Unit <mod_32u_16u>.
+    Related source file is "".
+    Found 48-bit adder for signal <n2653> created at line 0.
+    Found 48-bit adder for signal <GND_13_o_b[15]_add_1_OUT> created at line 0.
+    Found 47-bit adder for signal <n2657> created at line 0.
+    Found 47-bit adder for signal <GND_13_o_b[15]_add_3_OUT> created at line 0.
+    Found 46-bit adder for signal <n2661> created at line 0.
+    Found 46-bit adder for signal <GND_13_o_b[15]_add_5_OUT> created at line 0.
+    Found 45-bit adder for signal <n2665> created at line 0.
+    Found 45-bit adder for signal <GND_13_o_b[15]_add_7_OUT> created at line 0.
+    Found 44-bit adder for signal <n2669> created at line 0.
+    Found 44-bit adder for signal <GND_13_o_b[15]_add_9_OUT> created at line 0.
+    Found 43-bit adder for signal <n2673> created at line 0.
+    Found 43-bit adder for signal <GND_13_o_b[15]_add_11_OUT> created at line 0.
+    Found 42-bit adder for signal <n2677> created at line 0.
+    Found 42-bit adder for signal <GND_13_o_b[15]_add_13_OUT> created at line 0.
+    Found 41-bit adder for signal <n2681> created at line 0.
+    Found 41-bit adder for signal <GND_13_o_b[15]_add_15_OUT> created at line 0.
+    Found 40-bit adder for signal <n2685> created at line 0.
+    Found 40-bit adder for signal <GND_13_o_b[15]_add_17_OUT> created at line 0.
+    Found 39-bit adder for signal <n2689> created at line 0.
+    Found 39-bit adder for signal <GND_13_o_b[15]_add_19_OUT> created at line 0.
+    Found 38-bit adder for signal <n2693> created at line 0.
+    Found 38-bit adder for signal <GND_13_o_b[15]_add_21_OUT> created at line 0.
+    Found 37-bit adder for signal <n2697> created at line 0.
+    Found 37-bit adder for signal <GND_13_o_b[15]_add_23_OUT> created at line 0.
+    Found 36-bit adder for signal <n2701> created at line 0.
+    Found 36-bit adder for signal <GND_13_o_b[15]_add_25_OUT> created at line 0.
+    Found 35-bit adder for signal <n2705> created at line 0.
+    Found 35-bit adder for signal <GND_13_o_b[15]_add_27_OUT> created at line 0.
+    Found 34-bit adder for signal <n2709> created at line 0.
+    Found 34-bit adder for signal <GND_13_o_b[15]_add_29_OUT> created at line 0.
+    Found 33-bit adder for signal <n2713> created at line 0.
+    Found 33-bit adder for signal <GND_13_o_b[15]_add_31_OUT> created at line 0.
+    Found 32-bit adder for signal <n2717> created at line 0.
+    Found 32-bit adder for signal <a[31]_b[15]_add_33_OUT> created at line 0.
+    Found 32-bit adder for signal <n2721> created at line 0.
+    Found 32-bit adder for signal <a[31]_GND_13_o_add_35_OUT> created at line 0.
+    Found 32-bit adder for signal <n2725> created at line 0.
+    Found 32-bit adder for signal <a[31]_GND_13_o_add_37_OUT> created at line 0.
+    Found 32-bit adder for signal <n2729> created at line 0.
+    Found 32-bit adder for signal <a[31]_GND_13_o_add_39_OUT> created at line 0.
+    Found 32-bit adder for signal <n2733> created at line 0.
+    Found 32-bit adder for signal <a[31]_GND_13_o_add_41_OUT> created at line 0.
+    Found 32-bit adder for signal <n2737> created at line 0.
+    Found 32-bit adder for signal <a[31]_GND_13_o_add_43_OUT> created at line 0.
+    Found 32-bit adder for signal <n2741> created at line 0.
+    Found 32-bit adder for signal <a[31]_GND_13_o_add_45_OUT> created at line 0.
+    Found 32-bit adder for signal <n2745> created at line 0.
+    Found 32-bit adder for signal <a[31]_GND_13_o_add_47_OUT> created at line 0.
+    Found 32-bit adder for signal <n2749> created at line 0.
+    Found 32-bit adder for signal <a[31]_GND_13_o_add_49_OUT> created at line 0.
+    Found 32-bit adder for signal <n2753> created at line 0.
+    Found 32-bit adder for signal <a[31]_GND_13_o_add_51_OUT> created at line 0.
+    Found 32-bit adder for signal <n2757> created at line 0.
+    Found 32-bit adder for signal <a[31]_GND_13_o_add_53_OUT> created at line 0.
+    Found 32-bit adder for signal <n2761> created at line 0.
+    Found 32-bit adder for signal <a[31]_GND_13_o_add_55_OUT> created at line 0.
+    Found 32-bit adder for signal <n2765> created at line 0.
+    Found 32-bit adder for signal <a[31]_GND_13_o_add_57_OUT> created at line 0.
+    Found 32-bit adder for signal <n2769> created at line 0.
+    Found 32-bit adder for signal <a[31]_GND_13_o_add_59_OUT> created at line 0.
+    Found 32-bit adder for signal <n2773> created at line 0.
+    Found 32-bit adder for signal <a[31]_GND_13_o_add_61_OUT> created at line 0.
+    Found 32-bit adder for signal <n2777> created at line 0.
+    Found 32-bit adder for signal <a[31]_GND_13_o_add_63_OUT> created at line 0.
+    Found 32-bit adder for signal <n2781> created at line 0.
+    Found 32-bit adder for signal <a[31]_GND_13_o_add_65_OUT> created at line 0.
+    Found 48-bit comparator lessequal for signal <BUS_0001> created at line 0
+    Found 47-bit comparator lessequal for signal <BUS_0002> created at line 0
+    Found 46-bit comparator lessequal for signal <BUS_0003> created at line 0
+    Found 45-bit comparator lessequal for signal <BUS_0004> created at line 0
+    Found 44-bit comparator lessequal for signal <BUS_0005> created at line 0
+    Found 43-bit comparator lessequal for signal <BUS_0006> created at line 0
+    Found 42-bit comparator lessequal for signal <BUS_0007> created at line 0
+    Found 41-bit comparator lessequal for signal <BUS_0008> created at line 0
+    Found 40-bit comparator lessequal for signal <BUS_0009> created at line 0
+    Found 39-bit comparator lessequal for signal <BUS_0010> created at line 0
+    Found 38-bit comparator lessequal for signal <BUS_0011> created at line 0
+    Found 37-bit comparator lessequal for signal <BUS_0012> created at line 0
+    Found 36-bit comparator lessequal for signal <BUS_0013> created at line 0
+    Found 35-bit comparator lessequal for signal <BUS_0014> created at line 0
+    Found 34-bit comparator lessequal for signal <BUS_0015> created at line 0
+    Found 33-bit comparator lessequal for signal <BUS_0016> created at line 0
+    Found 32-bit comparator lessequal for signal <BUS_0017> created at line 0
+    Found 32-bit comparator lessequal for signal <BUS_0018> created at line 0
+    Found 32-bit comparator lessequal for signal <BUS_0019> created at line 0
+    Found 32-bit comparator lessequal for signal <BUS_0020> created at line 0
+    Found 32-bit comparator lessequal for signal <BUS_0021> created at line 0
+    Found 32-bit comparator lessequal for signal <BUS_0022> created at line 0
+    Found 32-bit comparator lessequal for signal <BUS_0023> created at line 0
+    Found 32-bit comparator lessequal for signal <BUS_0024> created at line 0
+    Found 32-bit comparator lessequal for signal <BUS_0025> created at line 0
+    Found 32-bit comparator lessequal for signal <BUS_0026> created at line 0
+    Found 32-bit comparator lessequal for signal <BUS_0027> created at line 0
+    Found 32-bit comparator lessequal for signal <BUS_0028> created at line 0
+    Found 32-bit comparator lessequal for signal <BUS_0029> created at line 0
+    Found 32-bit comparator lessequal for signal <BUS_0030> created at line 0
+    Found 32-bit comparator lessequal for signal <BUS_0031> created at line 0
+    Found 32-bit comparator lessequal for signal <BUS_0032> created at line 0
+    Found 32-bit comparator lessequal for signal <BUS_0033> created at line 0
+    Summary:
+	inferred  66 Adder/Subtractor(s).
+	inferred  33 Comparator(s).
+	inferred 1025 Multiplexer(s).
+Unit <mod_32u_16u> synthesized.
+
+Synthesizing Unit <text_register>.
+    Related source file is "/home/isaacd/Documents/Projects/Xilinx/secure_meter/text_register.v".
+    Found 160-bit register for signal <DD>.
+    Found 160-bit register for signal <Q>.
+    Summary:
+	inferred 320 D-type flip-flop(s).
+Unit <text_register> synthesized.
+
+Synthesizing Unit <tribuffer>.
+    Related source file is "/home/isaacd/Documents/Projects/Xilinx/secure_meter/tribuffer.v".
+        N = 160
+    Found 1-bit tristate buffer for signal <Y<159>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<158>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<157>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<156>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<155>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<154>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<153>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<152>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<151>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<150>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<149>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<148>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<147>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<146>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<145>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<144>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<143>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<142>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<141>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<140>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<139>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<138>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<137>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<136>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<135>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<134>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<133>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<132>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<131>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<130>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<129>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<128>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<127>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<126>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<125>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<124>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<123>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<122>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<121>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<120>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<119>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<118>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<117>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<116>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<115>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<114>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<113>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<112>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<111>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<110>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<109>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<108>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<107>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<106>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<105>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<104>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<103>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<102>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<101>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<100>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<99>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<98>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<97>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<96>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<95>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<94>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<93>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<92>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<91>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<90>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<89>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<88>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<87>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<86>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<85>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<84>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<83>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<82>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<81>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<80>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<79>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<78>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<77>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<76>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<75>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<74>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<73>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<72>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<71>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<70>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<69>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<68>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<67>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<66>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<65>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<64>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<63>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<62>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<61>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<60>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<59>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<58>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<57>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<56>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<55>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<54>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<53>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<52>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<51>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<50>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<49>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<48>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<47>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<46>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<45>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<44>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<43>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<42>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<41>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<40>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<39>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<38>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<37>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<36>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<35>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<34>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<33>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<32>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<31>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<30>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<29>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<28>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<27>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<26>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<25>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<24>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<23>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<22>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<21>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<20>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<19>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<18>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<17>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<16>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<15>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<14>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<13>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<12>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<11>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<10>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<9>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<8>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<7>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<6>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<5>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<4>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<3>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<2>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<1>> created at line 7
+    Found 1-bit tristate buffer for signal <Y<0>> created at line 7
+    Summary:
+	inferred 160 Tristate(s).
+Unit <tribuffer> synthesized.
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# Multipliers                                          : 1
+ 32x16-bit multiplier                                  : 1
+# Adders/Subtractors                                   : 67
+ 32-bit adder                                          : 34
+ 33-bit adder                                          : 2
+ 34-bit adder                                          : 2
+ 35-bit adder                                          : 2
+ 36-bit adder                                          : 2
+ 37-bit adder                                          : 2
+ 38-bit adder                                          : 2
+ 39-bit adder                                          : 2
+ 40-bit adder                                          : 2
+ 41-bit adder                                          : 2
+ 42-bit adder                                          : 2
+ 43-bit adder                                          : 2
+ 44-bit adder                                          : 2
+ 45-bit adder                                          : 2
+ 46-bit adder                                          : 2
+ 47-bit adder                                          : 2
+ 48-bit adder                                          : 2
+ 8-bit adder                                           : 1
+# Registers                                            : 7
+ 16-bit register                                       : 2
+ 160-bit register                                      : 3
+ 32-bit register                                       : 1
+ 8-bit register                                        : 1
+# Comparators                                          : 34
+ 32-bit comparator lessequal                           : 17
+ 33-bit comparator lessequal                           : 1
+ 34-bit comparator lessequal                           : 1
+ 35-bit comparator lessequal                           : 1
+ 36-bit comparator lessequal                           : 1
+ 37-bit comparator lessequal                           : 1
+ 38-bit comparator lessequal                           : 1
+ 39-bit comparator lessequal                           : 1
+ 40-bit comparator lessequal                           : 1
+ 41-bit comparator lessequal                           : 1
+ 42-bit comparator lessequal                           : 1
+ 43-bit comparator lessequal                           : 1
+ 44-bit comparator lessequal                           : 1
+ 45-bit comparator lessequal                           : 1
+ 46-bit comparator lessequal                           : 1
+ 47-bit comparator lessequal                           : 1
+ 48-bit comparator lessequal                           : 1
+ 8-bit comparator greater                              : 1
+# Multiplexers                                         : 1027
+ 1-bit 2-to-1 multiplexer                              : 1024
+ 16-bit 2-to-1 multiplexer                             : 1
+ 32-bit 2-to-1 multiplexer                             : 1
+ 8-bit 2-to-1 multiplexer                              : 1
+# Tristates                                            : 160
+ 1-bit tristate buffer                                 : 160
+
+=========================================================================
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+
+Synthesizing (advanced) Unit <down_counter>.
+The following registers are absorbed into counter <regE/Q>: 1 register on signal <regE/Q>.
+Unit <down_counter> synthesized (advanced).
+
+=========================================================================
+Advanced HDL Synthesis Report
+
+Macro Statistics
+# Multipliers                                          : 1
+ 32x16-bit multiplier                                  : 1
+# Adders/Subtractors                                   : 34
+ 16-bit adder carry in                                 : 1
+ 32-bit adder carry in                                 : 32
+ 8-bit adder                                           : 1
+# Counters                                             : 1
+ 8-bit up counter                                      : 1
+# Registers                                            : 544
+ Flip-Flops                                            : 544
+# Comparators                                          : 34
+ 32-bit comparator lessequal                           : 17
+ 33-bit comparator lessequal                           : 1
+ 34-bit comparator lessequal                           : 1
+ 35-bit comparator lessequal                           : 1
+ 36-bit comparator lessequal                           : 1
+ 37-bit comparator lessequal                           : 1
+ 38-bit comparator lessequal                           : 1
+ 39-bit comparator lessequal                           : 1
+ 40-bit comparator lessequal                           : 1
+ 41-bit comparator lessequal                           : 1
+ 42-bit comparator lessequal                           : 1
+ 43-bit comparator lessequal                           : 1
+ 44-bit comparator lessequal                           : 1
+ 45-bit comparator lessequal                           : 1
+ 46-bit comparator lessequal                           : 1
+ 47-bit comparator lessequal                           : 1
+ 48-bit comparator lessequal                           : 1
+ 8-bit comparator greater                              : 1
+# Multiplexers                                         : 1027
+ 1-bit 2-to-1 multiplexer                              : 1024
+ 16-bit 2-to-1 multiplexer                             : 1
+ 32-bit 2-to-1 multiplexer                             : 1
+ 8-bit 2-to-1 multiplexer                              : 1
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+
+Optimizing unit <DP> ...
+
+Optimizing unit <shift_register> ...
+
+Optimizing unit <register> ...
+
+Optimizing unit <register_2> ...
+
+Optimizing unit <text_register> ...
+
+Optimizing unit <mod_32u_16u> ...
+
+Mapping all equations...
+Building and optimizing final netlist ...
+Found area constraint ratio of 100 (+ 5) on block DP, actual ratio is 3.
+FlipFlop regN/Q_0 has been replicated 3 time(s)
+INFO:Xst:1843 - HDL ADVISOR - FlipFlop regN/Q_0 connected to a primary input has been replicated
+FlipFlop regN/Q_1 has been replicated 3 time(s)
+INFO:Xst:1843 - HDL ADVISOR - FlipFlop regN/Q_1 connected to a primary input has been replicated
+FlipFlop regN/Q_10 has been replicated 2 time(s)
+INFO:Xst:1843 - HDL ADVISOR - FlipFlop regN/Q_10 connected to a primary input has been replicated
+FlipFlop regN/Q_11 has been replicated 2 time(s)
+INFO:Xst:1843 - HDL ADVISOR - FlipFlop regN/Q_11 connected to a primary input has been replicated
+FlipFlop regN/Q_12 has been replicated 2 time(s)
+INFO:Xst:1843 - HDL ADVISOR - FlipFlop regN/Q_12 connected to a primary input has been replicated
+FlipFlop regN/Q_13 has been replicated 2 time(s)
+INFO:Xst:1843 - HDL ADVISOR - FlipFlop regN/Q_13 connected to a primary input has been replicated
+FlipFlop regN/Q_14 has been replicated 2 time(s)
+INFO:Xst:1843 - HDL ADVISOR - FlipFlop regN/Q_14 connected to a primary input has been replicated
+FlipFlop regN/Q_15 has been replicated 2 time(s)
+INFO:Xst:1843 - HDL ADVISOR - FlipFlop regN/Q_15 connected to a primary input has been replicated
+FlipFlop regN/Q_3 has been replicated 4 time(s)
+INFO:Xst:1843 - HDL ADVISOR - FlipFlop regN/Q_3 connected to a primary input has been replicated
+FlipFlop regN/Q_4 has been replicated 2 time(s)
+INFO:Xst:1843 - HDL ADVISOR - FlipFlop regN/Q_4 connected to a primary input has been replicated
+FlipFlop regN/Q_5 has been replicated 2 time(s)
+INFO:Xst:1843 - HDL ADVISOR - FlipFlop regN/Q_5 connected to a primary input has been replicated
+FlipFlop regN/Q_6 has been replicated 2 time(s)
+INFO:Xst:1843 - HDL ADVISOR - FlipFlop regN/Q_6 connected to a primary input has been replicated
+FlipFlop regN/Q_7 has been replicated 2 time(s)
+INFO:Xst:1843 - HDL ADVISOR - FlipFlop regN/Q_7 connected to a primary input has been replicated
+FlipFlop regN/Q_8 has been replicated 2 time(s)
+INFO:Xst:1843 - HDL ADVISOR - FlipFlop regN/Q_8 connected to a primary input has been replicated
+FlipFlop regN/Q_9 has been replicated 2 time(s)
+INFO:Xst:1843 - HDL ADVISOR - FlipFlop regN/Q_9 connected to a primary input has been replicated
+
+Final Macro Processing ...
+
+=========================================================================
+Final Register Report
+
+Macro Statistics
+# Registers                                            : 586
+ Flip-Flops                                            : 586
+
+=========================================================================
+
+=========================================================================
+*                           Partition Report                            *
+=========================================================================
+
+Partition Implementation Status
+-------------------------------
+
+  No Partitions were found in this design.
+
+-------------------------------
+
+=========================================================================
+*                            Design Summary                             *
+=========================================================================
+
+Top Level Output File Name         : DP.ngc
+
+Primitive and Black Box Usage:
+------------------------------
+# BELS                             : 2950
+#      GND                         : 1
+#      INV                         : 5
+#      LUT2                        : 62
+#      LUT3                        : 406
+#      LUT4                        : 383
+#      LUT5                        : 522
+#      LUT6                        : 346
+#      MUXCY                       : 719
+#      VCC                         : 1
+#      XORCY                       : 505
+# FlipFlops/Latches                : 586
+#      FDCE                        : 586
+# Clock Buffers                    : 1
+#      BUFGP                       : 1
+# IO Buffers                       : 356
+#      IBUF                        : 195
+#      OBUF                        : 1
+#      OBUFT                       : 160
+# DSPs                             : 2
+#      DSP48E1                     : 2
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 7a100tcsg324-1 
+
+
+Slice Logic Utilization: 
+ Number of Slice Registers:             586  out of  126800     0%  
+ Number of Slice LUTs:                 1724  out of  63400     2%  
+    Number used as Logic:              1724  out of  63400     2%  
+
+Slice Logic Distribution: 
+ Number of LUT Flip Flop pairs used:   2089
+   Number with an unused Flip Flop:    1503  out of   2089    71%  
+   Number with an unused LUT:           365  out of   2089    17%  
+   Number of fully used LUT-FF pairs:   221  out of   2089    10%  
+   Number of unique control sets:         7
+
+IO Utilization: 
+ Number of IOs:                         357
+ Number of bonded IOBs:                 357  out of    210   170% (*) 
+
+Specific Feature Utilization:
+ Number of BUFG/BUFGCTRLs:                1  out of     32     3%  
+ Number of DSP48E1s:                      2  out of    240     0%  
+
+WARNING:Xst:1336 -  (*) More than 100% of Device resources are used
+
+---------------------------
+Partition Resource Summary:
+---------------------------
+
+  No Partitions were found in this design.
+
+---------------------------
+
+
+=========================================================================
+Timing Report
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)  | Load  |
+-----------------------------------+------------------------+-------+
+clk                                | BUFGP                  | 586   |
+-----------------------------------+------------------------+-------+
+
+Asynchronous Control Signals Information:
+----------------------------------------
+No asynchronous control signals found in this design
+
+Timing Summary:
+---------------
+Speed Grade: -1
+
+   Minimum period: 78.676ns (Maximum Frequency: 12.710MHz)
+   Minimum input arrival time before clock: 2.088ns
+   Maximum output required time after clock: 2.786ns
+   Maximum combinational path delay: 2.014ns
+
+Timing Details:
+---------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'clk'
+  Clock period: 78.676ns (frequency: 12.710MHz)
+  Total number of paths / destination ports: 81932672374672830633260878571077244323720222212096 / 520
+-------------------------------------------------------------------------
+Delay:               78.676ns (Levels of Logic = 303)
+  Source:            regN/Q_13_1 (FF)
+  Destination:       regC/DD_15 (FF)
+  Source Clock:      clk rising
+  Destination Clock: clk rising
+
+  Data Path: regN/Q_13_1 to regC/DD_15
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDCE:C->Q             1   0.478   0.939  regN/Q_13_1 (regN/Q_13_1)
+     LUT6:I0->O           11   0.124   0.602  mod0/A[31]_B[15]_mod_0/BUS_0002_INV_59_o221 (mod0/A[31]_B[15]_mod_0/BUS_0002_INV_59_o221)
+     LUT6:I4->O            4   0.124   0.556  mod0/A[31]_B[15]_mod_0/Mmux_a[31]_GND_13_o_MUX_475_o11 (mod0/A[31]_B[15]_mod_0/a[31]_GND_13_o_MUX_475_o)
+     LUT6:I4->O            1   0.124   0.536  mod0/A[31]_B[15]_mod_0/BUS_0004_INV_154_o3_SW9 (N41)
+     LUT6:I4->O            4   0.124   0.796  mod0/A[31]_B[15]_mod_0/Mmux_a[30]_GND_13_o_MUX_566_o11 (mod0/A[31]_B[15]_mod_0/a[30]_GND_13_o_MUX_566_o)
+     LUT5:I1->O            1   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0005_INV_200_o_lut<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0005_INV_200_o_lut<1>)
+     MUXCY:S->O            1   0.472   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0005_INV_200_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0005_INV_200_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0005_INV_200_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0005_INV_200_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0005_INV_200_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0005_INV_200_o_cy<3>)
+     MUXCY:CI->O           9   0.334   0.474  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0005_INV_200_o_cy<4> (mod0/A[31]_B[15]_mod_0/BUS_0005_INV_200_o)
+     LUT3:I2->O            3   0.124   0.790  mod0/A[31]_B[15]_mod_0/Mmux_a[28]_GND_13_o_MUX_656_o11 (mod0/A[31]_B[15]_mod_0/a[28]_GND_13_o_MUX_656_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0006_INV_245_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0006_INV_245_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0006_INV_245_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0006_INV_245_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0006_INV_245_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0006_INV_245_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0006_INV_245_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0006_INV_245_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0006_INV_245_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0006_INV_245_o_cy<3>)
+     MUXCY:CI->O          14   0.334   0.506  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0006_INV_245_o_cy<4> (mod0/A[31]_B[15]_mod_0/BUS_0006_INV_245_o)
+     LUT3:I2->O            4   0.124   0.796  mod0/A[31]_B[15]_mod_0/Mmux_a[27]_GND_13_o_MUX_743_o11 (mod0/A[31]_B[15]_mod_0/a[27]_GND_13_o_MUX_743_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0007_INV_289_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0007_INV_289_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0007_INV_289_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0007_INV_289_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0007_INV_289_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0007_INV_289_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0007_INV_289_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0007_INV_289_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0007_INV_289_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0007_INV_289_o_cy<3>)
+     MUXCY:CI->O          24   0.334   0.567  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0007_INV_289_o_cy<4> (mod0/A[31]_B[15]_mod_0/BUS_0007_INV_289_o)
+     LUT3:I2->O            3   0.124   0.790  mod0/A[31]_B[15]_mod_0/Mmux_a[26]_GND_13_o_MUX_828_o11 (mod0/A[31]_B[15]_mod_0/a[26]_GND_13_o_MUX_828_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0008_INV_332_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0008_INV_332_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0008_INV_332_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0008_INV_332_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0008_INV_332_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0008_INV_332_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0008_INV_332_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0008_INV_332_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0008_INV_332_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0008_INV_332_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0008_INV_332_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0008_INV_332_o_cy<4>)
+     MUXCY:CI->O          22   0.334   0.557  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0008_INV_332_o_cy<5> (mod0/A[31]_B[15]_mod_0/BUS_0008_INV_332_o)
+     LUT3:I2->O            4   0.124   0.796  mod0/A[31]_B[15]_mod_0/Mmux_a[25]_GND_13_o_MUX_911_o11 (mod0/A[31]_B[15]_mod_0/a[25]_GND_13_o_MUX_911_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0009_INV_374_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0009_INV_374_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0009_INV_374_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0009_INV_374_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0009_INV_374_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0009_INV_374_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0009_INV_374_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0009_INV_374_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0009_INV_374_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0009_INV_374_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0009_INV_374_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0009_INV_374_o_cy<4>)
+     MUXCY:CI->O          32   0.334   0.574  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0009_INV_374_o_cy<5> (mod0/A[31]_B[15]_mod_0/BUS_0009_INV_374_o)
+     LUT3:I2->O            3   0.124   0.790  mod0/A[31]_B[15]_mod_0/Mmux_a[24]_GND_13_o_MUX_992_o11 (mod0/A[31]_B[15]_mod_0/a[24]_GND_13_o_MUX_992_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0010_INV_415_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0010_INV_415_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0010_INV_415_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0010_INV_415_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0010_INV_415_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0010_INV_415_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0010_INV_415_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0010_INV_415_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0010_INV_415_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0010_INV_415_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0010_INV_415_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0010_INV_415_o_cy<4>)
+     MUXCY:CI->O          28   0.334   0.573  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0010_INV_415_o_cy<5> (mod0/A[31]_B[15]_mod_0/BUS_0010_INV_415_o)
+     LUT3:I2->O            4   0.124   0.796  mod0/A[31]_B[15]_mod_0/Mmux_a[23]_GND_13_o_MUX_1071_o11 (mod0/A[31]_B[15]_mod_0/a[23]_GND_13_o_MUX_1071_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0011_INV_455_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0011_INV_455_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0011_INV_455_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0011_INV_455_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0011_INV_455_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0011_INV_455_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0011_INV_455_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0011_INV_455_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0011_INV_455_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0011_INV_455_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0011_INV_455_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0011_INV_455_o_cy<4>)
+     MUXCY:CI->O          40   0.334   0.575  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0011_INV_455_o_cy<5> (mod0/A[31]_B[15]_mod_0/BUS_0011_INV_455_o)
+     LUT3:I2->O            3   0.124   0.790  mod0/A[31]_B[15]_mod_0/Mmux_a[22]_GND_13_o_MUX_1148_o11 (mod0/A[31]_B[15]_mod_0/a[22]_GND_13_o_MUX_1148_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0012_INV_494_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0012_INV_494_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0012_INV_494_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0012_INV_494_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0012_INV_494_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0012_INV_494_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0012_INV_494_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0012_INV_494_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0012_INV_494_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0012_INV_494_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0012_INV_494_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0012_INV_494_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0012_INV_494_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0012_INV_494_o_cy<5>)
+     MUXCY:CI->O          34   0.334   0.574  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0012_INV_494_o_cy<6> (mod0/A[31]_B[15]_mod_0/BUS_0012_INV_494_o)
+     LUT3:I2->O            4   0.124   0.796  mod0/A[31]_B[15]_mod_0/Mmux_a[21]_GND_13_o_MUX_1223_o11 (mod0/A[31]_B[15]_mod_0/a[21]_GND_13_o_MUX_1223_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0013_INV_532_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0013_INV_532_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0013_INV_532_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0013_INV_532_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0013_INV_532_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0013_INV_532_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0013_INV_532_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0013_INV_532_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0013_INV_532_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0013_INV_532_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0013_INV_532_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0013_INV_532_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0013_INV_532_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0013_INV_532_o_cy<5>)
+     MUXCY:CI->O          48   0.334   0.577  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0013_INV_532_o_cy<6> (mod0/A[31]_B[15]_mod_0/BUS_0013_INV_532_o)
+     LUT3:I2->O            3   0.124   0.790  mod0/A[31]_B[15]_mod_0/Mmux_a[20]_GND_13_o_MUX_1296_o11 (mod0/A[31]_B[15]_mod_0/a[20]_GND_13_o_MUX_1296_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0014_INV_569_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0014_INV_569_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0014_INV_569_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0014_INV_569_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0014_INV_569_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0014_INV_569_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0014_INV_569_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0014_INV_569_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0014_INV_569_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0014_INV_569_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0014_INV_569_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0014_INV_569_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0014_INV_569_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0014_INV_569_o_cy<5>)
+     MUXCY:CI->O          40   0.334   0.575  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0014_INV_569_o_cy<6> (mod0/A[31]_B[15]_mod_0/BUS_0014_INV_569_o)
+     LUT3:I2->O            4   0.124   0.796  mod0/A[31]_B[15]_mod_0/Mmux_a[19]_GND_13_o_MUX_1367_o11 (mod0/A[31]_B[15]_mod_0/a[19]_GND_13_o_MUX_1367_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0015_INV_605_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0015_INV_605_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0015_INV_605_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0015_INV_605_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0015_INV_605_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0015_INV_605_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0015_INV_605_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0015_INV_605_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0015_INV_605_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0015_INV_605_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0015_INV_605_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0015_INV_605_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0015_INV_605_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0015_INV_605_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0015_INV_605_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0015_INV_605_o_cy<6>)
+     MUXCY:CI->O          56   0.334   0.579  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0015_INV_605_o_cy<7> (mod0/A[31]_B[15]_mod_0/BUS_0015_INV_605_o)
+     LUT3:I2->O            3   0.124   0.790  mod0/A[31]_B[15]_mod_0/Mmux_a[18]_GND_13_o_MUX_1436_o11 (mod0/A[31]_B[15]_mod_0/a[18]_GND_13_o_MUX_1436_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0016_INV_640_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0016_INV_640_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0016_INV_640_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0016_INV_640_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0016_INV_640_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0016_INV_640_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0016_INV_640_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0016_INV_640_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0016_INV_640_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0016_INV_640_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0016_INV_640_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0016_INV_640_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0016_INV_640_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0016_INV_640_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0016_INV_640_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0016_INV_640_o_cy<6>)
+     MUXCY:CI->O          46   0.334   0.577  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0016_INV_640_o_cy<7> (mod0/A[31]_B[15]_mod_0/BUS_0016_INV_640_o)
+     LUT3:I2->O            4   0.124   0.796  mod0/A[31]_B[15]_mod_0/Mmux_a[17]_GND_13_o_MUX_1503_o11 (mod0/A[31]_B[15]_mod_0/a[17]_GND_13_o_MUX_1503_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0017_INV_674_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0017_INV_674_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0017_INV_674_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0017_INV_674_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0017_INV_674_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0017_INV_674_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0017_INV_674_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0017_INV_674_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0017_INV_674_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0017_INV_674_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0017_INV_674_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0017_INV_674_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0017_INV_674_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0017_INV_674_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0017_INV_674_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0017_INV_674_o_cy<6>)
+     MUXCY:CI->O          65   0.334   0.581  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0017_INV_674_o_cy<7> (mod0/A[31]_B[15]_mod_0/BUS_0017_INV_674_o)
+     LUT3:I2->O            3   0.124   0.790  mod0/A[31]_B[15]_mod_0/Mmux_a[16]_a[31]_MUX_1568_o11 (mod0/A[31]_B[15]_mod_0/a[16]_a[31]_MUX_1568_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0018_INV_707_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0018_INV_707_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0018_INV_707_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0018_INV_707_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0018_INV_707_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0018_INV_707_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0018_INV_707_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0018_INV_707_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0018_INV_707_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0018_INV_707_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0018_INV_707_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0018_INV_707_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0018_INV_707_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0018_INV_707_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0018_INV_707_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0018_INV_707_o_cy<6>)
+     MUXCY:CI->O          53   0.334   0.578  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0018_INV_707_o_cy<7> (mod0/A[31]_B[15]_mod_0/BUS_0018_INV_707_o)
+     LUT3:I2->O            3   0.124   0.790  mod0/A[31]_B[15]_mod_0/Mmux_a[0]_a[31]_MUX_1616_o161 (mod0/A[31]_B[15]_mod_0/a[15]_a[31]_MUX_1601_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_cy<6>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_cy<7> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_cy<7>)
+     MUXCY:CI->O          71   0.334   0.582  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0019_INV_740_o_cy<8> (mod0/A[31]_B[15]_mod_0/BUS_0019_INV_740_o)
+     LUT3:I2->O            4   0.124   0.796  mod0/A[31]_B[15]_mod_0/Mmux_a[0]_a[31]_MUX_1648_o151 (mod0/A[31]_B[15]_mod_0/a[14]_a[31]_MUX_1634_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_cy<6>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_cy<7> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_cy<7>)
+     MUXCY:CI->O          60   0.334   0.580  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0020_INV_773_o_cy<8> (mod0/A[31]_B[15]_mod_0/BUS_0020_INV_773_o)
+     LUT3:I2->O            3   0.124   0.790  mod0/A[31]_B[15]_mod_0/Mmux_a[0]_a[31]_MUX_1680_o141 (mod0/A[31]_B[15]_mod_0/a[13]_a[31]_MUX_1667_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_cy<6>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_cy<7> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_cy<7>)
+     MUXCY:CI->O          77   0.334   0.583  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0021_INV_806_o_cy<8> (mod0/A[31]_B[15]_mod_0/BUS_0021_INV_806_o)
+     LUT3:I2->O            4   0.124   0.796  mod0/A[31]_B[15]_mod_0/Mmux_a[0]_a[31]_MUX_1712_o131 (mod0/A[31]_B[15]_mod_0/a[12]_a[31]_MUX_1700_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_cy<6>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_cy<7> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_cy<7>)
+     MUXCY:CI->O          69   0.334   0.582  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0022_INV_839_o_cy<8> (mod0/A[31]_B[15]_mod_0/BUS_0022_INV_839_o)
+     LUT3:I2->O            3   0.124   0.790  mod0/A[31]_B[15]_mod_0/Mmux_a[0]_a[31]_MUX_1744_o121 (mod0/A[31]_B[15]_mod_0/a[11]_a[31]_MUX_1733_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_cy<6>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_cy<7> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_cy<7>)
+     MUXCY:CI->O          84   0.334   0.585  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0023_INV_872_o_cy<8> (mod0/A[31]_B[15]_mod_0/BUS_0023_INV_872_o)
+     LUT3:I2->O            4   0.124   0.796  mod0/A[31]_B[15]_mod_0/Mmux_a[0]_a[31]_MUX_1776_o111 (mod0/A[31]_B[15]_mod_0/a[10]_a[31]_MUX_1766_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<6>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<7> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<7>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<8> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<8>)
+     MUXCY:CI->O          76   0.334   0.583  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0024_INV_905_o_cy<9> (mod0/A[31]_B[15]_mod_0/BUS_0024_INV_905_o)
+     LUT3:I2->O            3   0.124   0.790  mod0/A[31]_B[15]_mod_0/Mmux_a[0]_a[31]_MUX_1808_o1151 (mod0/A[31]_B[15]_mod_0/a[9]_a[31]_MUX_1799_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<6>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<7> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<7>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<8> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<8>)
+     MUXCY:CI->O          89   0.334   0.586  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0025_INV_938_o_cy<9> (mod0/A[31]_B[15]_mod_0/BUS_0025_INV_938_o)
+     LUT3:I2->O            4   0.124   0.796  mod0/A[31]_B[15]_mod_0/Mmux_a[0]_a[31]_MUX_1840_o1141 (mod0/A[31]_B[15]_mod_0/a[8]_a[31]_MUX_1832_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<6>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<7> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<7>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<8> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<8>)
+     MUXCY:CI->O          84   0.334   0.585  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0026_INV_971_o_cy<9> (mod0/A[31]_B[15]_mod_0/BUS_0026_INV_971_o)
+     LUT3:I2->O            3   0.124   0.790  mod0/A[31]_B[15]_mod_0/Mmux_a[0]_a[31]_MUX_1872_o1131 (mod0/A[31]_B[15]_mod_0/a[7]_a[31]_MUX_1865_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<6>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<7> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<7>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<8> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<8>)
+     MUXCY:CI->O          96   0.334   0.588  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0027_INV_1004_o_cy<9> (mod0/A[31]_B[15]_mod_0/BUS_0027_INV_1004_o)
+     LUT3:I2->O            4   0.124   0.796  mod0/A[31]_B[15]_mod_0/Mmux_a[0]_a[31]_MUX_1904_o1121 (mod0/A[31]_B[15]_mod_0/a[6]_a[31]_MUX_1898_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<6>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<7> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<7>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<8> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<8>)
+     MUXCY:CI->O          93   0.334   0.587  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0028_INV_1037_o_cy<9> (mod0/A[31]_B[15]_mod_0/BUS_0028_INV_1037_o)
+     LUT3:I2->O            3   0.124   0.790  mod0/A[31]_B[15]_mod_0/Mmux_a[0]_a[31]_MUX_1936_o1111 (mod0/A[31]_B[15]_mod_0/a[5]_a[31]_MUX_1931_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<6>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<7> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<7>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<8> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<8>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<9> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<9>)
+     MUXCY:CI->O         101   0.334   0.589  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0029_INV_1070_o_cy<10> (mod0/A[31]_B[15]_mod_0/BUS_0029_INV_1070_o)
+     LUT3:I2->O            4   0.124   0.796  mod0/A[31]_B[15]_mod_0/Mmux_a[0]_a[31]_MUX_1968_o1101 (mod0/A[31]_B[15]_mod_0/a[4]_a[31]_MUX_1964_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<6>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<7> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<7>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<8> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<8>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<9> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<9>)
+     MUXCY:CI->O         116   0.334   0.592  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0030_INV_1103_o_cy<10> (mod0/A[31]_B[15]_mod_0/BUS_0030_INV_1103_o)
+     LUT3:I2->O            4   0.124   0.796  mod0/A[31]_B[15]_mod_0/Mmux_a[0]_a[31]_MUX_2000_o191 (mod0/A[31]_B[15]_mod_0/a[3]_a[31]_MUX_1997_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<6>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<7> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<7>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<8> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<8>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<9> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<9>)
+     MUXCY:CI->O         104   0.334   0.589  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0031_INV_1136_o_cy<10> (mod0/A[31]_B[15]_mod_0/BUS_0031_INV_1136_o)
+     LUT3:I2->O            3   0.124   0.790  mod0/A[31]_B[15]_mod_0/Mmux_a[0]_a[31]_MUX_2032_o181 (mod0/A[31]_B[15]_mod_0/a[2]_a[31]_MUX_2030_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<6>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<7> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<7>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<8> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<8>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<9> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<9>)
+     MUXCY:CI->O          61   0.334   0.580  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0032_INV_1169_o_cy<10> (mod0/A[31]_B[15]_mod_0/BUS_0032_INV_1169_o)
+     LUT3:I2->O            2   0.124   0.782  mod0/A[31]_B[15]_mod_0/Mmux_a[0]_a[31]_MUX_2064_o171 (mod0/A[31]_B[15]_mod_0/a[1]_a[31]_MUX_2063_o)
+     LUT4:I0->O            0   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_lutdi (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_lutdi)
+     MUXCY:DI->O           1   0.456   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<0> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<1> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<2> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<3> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<4> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<5> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<5>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<6> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<6>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<7> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<7>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<8> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<8>)
+     MUXCY:CI->O           1   0.029   0.000  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<9> (mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<9>)
+     MUXCY:CI->O          16   0.334   0.519  mod0/A[31]_B[15]_mod_0/Mcompar_BUS_0033_INV_1202_o_cy<10> (mod0/A[31]_B[15]_mod_0/BUS_0033_INV_1202_o)
+     LUT3:I2->O            1   0.124   0.000  mod0/A[31]_B[15]_mod_0/Mmux_o17 (frommod<0>)
+     FDCE:D                    0.030          regC/DD_0
+    ----------------------------------------
+    Total                     78.676ns (36.482ns logic, 42.194ns route)
+                                       (46.4% logic, 53.6% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'clk'
+  Total number of paths / destination ports: 1990 / 1422
+-------------------------------------------------------------------------
+Offset:              2.088ns (Levels of Logic = 10)
+  Source:            muxsel0 (PAD)
+  Destination:       cnt0/regE/Q_7 (FF)
+  Destination Clock: clk rising
+
+  Data Path: muxsel0 to cnt0/regE/Q_7
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O            10   0.001   0.775  muxsel0_IBUF (cnt0/mux0/GND_3_o_GND_3_o_equal_1_o_inv)
+     LUT3:I0->O            1   0.124   0.000  cnt0/regE/Mcount_Q_lut<0> (cnt0/regE/Mcount_Q_lut<0>)
+     MUXCY:S->O            1   0.472   0.000  cnt0/regE/Mcount_Q_cy<0> (cnt0/regE/Mcount_Q_cy<0>)
+     MUXCY:CI->O           1   0.029   0.000  cnt0/regE/Mcount_Q_cy<1> (cnt0/regE/Mcount_Q_cy<1>)
+     MUXCY:CI->O           1   0.029   0.000  cnt0/regE/Mcount_Q_cy<2> (cnt0/regE/Mcount_Q_cy<2>)
+     MUXCY:CI->O           1   0.029   0.000  cnt0/regE/Mcount_Q_cy<3> (cnt0/regE/Mcount_Q_cy<3>)
+     MUXCY:CI->O           1   0.029   0.000  cnt0/regE/Mcount_Q_cy<4> (cnt0/regE/Mcount_Q_cy<4>)
+     MUXCY:CI->O           1   0.029   0.000  cnt0/regE/Mcount_Q_cy<5> (cnt0/regE/Mcount_Q_cy<5>)
+     MUXCY:CI->O           0   0.029   0.000  cnt0/regE/Mcount_Q_cy<6> (cnt0/regE/Mcount_Q_cy<6>)
+     XORCY:CI->O           1   0.510   0.000  cnt0/regE/Mcount_Q_xor<7> (cnt0/regE/Mcount_Q7)
+     FDCE:D                    0.030          cnt0/regE/Q_7
+    ----------------------------------------
+    Total                      2.088ns (1.312ns logic, 0.775ns route)
+                                       (62.9% logic, 37.1% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'clk'
+  Total number of paths / destination ports: 168 / 161
+-------------------------------------------------------------------------
+Offset:              2.786ns (Levels of Logic = 3)
+  Source:            cnt0/regE/Q_6 (FF)
+  Destination:       egt0 (PAD)
+  Source Clock:      clk rising
+
+  Data Path: cnt0/regE/Q_6 to egt0
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDCE:C->Q             2   0.478   0.945  cnt0/regE/Q_6 (cnt0/regE/Q_6)
+     LUT6:I0->O            1   0.124   0.716  egt011 (egt01)
+     LUT6:I3->O            1   0.124   0.399  egt014 (egt0_OBUF)
+     OBUF:I->O                 0.000          egt0_OBUF (egt0)
+    ----------------------------------------
+    Total                      2.786ns (0.726ns logic, 2.060ns route)
+                                       (26.1% logic, 73.9% route)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 169 / 161
+-------------------------------------------------------------------------
+Delay:               2.014ns (Levels of Logic = 4)
+  Source:            exponent<4> (PAD)
+  Destination:       egt0 (PAD)
+
+  Data Path: exponent<4> to egt0
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O             2   0.001   0.945  exponent_4_IBUF (exponent_4_IBUF)
+     LUT6:I0->O            1   0.124   0.421  egt013 (egt012)
+     LUT6:I5->O            1   0.124   0.399  egt014 (egt0_OBUF)
+     OBUF:I->O                 0.000          egt0_OBUF (egt0)
+    ----------------------------------------
+    Total                      2.014ns (0.249ns logic, 1.765ns route)
+                                       (12.4% logic, 87.6% route)
+
+=========================================================================
+
+Cross Clock Domains Report:
+--------------------------
+
+Clock to Setup on destination clock clk
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+clk            |   78.676|         |         |         |
+---------------+---------+---------+---------+---------+
+
+=========================================================================
+
+
+Total REAL time to Xst completion: 15.00 secs
+Total CPU time to Xst completion: 14.99 secs
+ 
+--> 
+
+
+Total memory usage is 508564 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :    1 (   0 filtered)
+Number of infos    :   15 (   0 filtered)
+
